@@ -12,7 +12,7 @@ This project uses a Random Forest classifier to predict match results (Win/Draw/
 - Model training using scikit-learn
 
 ## Results
-- Accuracy: ~55%
+- Accuracy: ~60%
 - Strong performance on home wins
 - Lower performance on draws (common challenge, hard to predcit because its less frequent)
 
